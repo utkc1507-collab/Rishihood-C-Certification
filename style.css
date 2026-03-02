@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.certificate-container {
+    padding: 20px;
+}
+
+.certificate {
+    background-color: #ffffff;
+    width: 800px;
+    padding: 40px;
+    border: 6px solid #1e3a8a;
+    text-align: center;
+}
+
+.title {
+    font-size: 36px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.student-name {
+    font-size: 28px;
+    color: #111827;
+    margin: 15px 0;
+}
+
+.description {
+    font-size: 16px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.course-box {
+    margin: 25px auto;
+    padding: 15px;
+    width: 60%;
+    border: 2px dashed #1e3a8a;
+}
+
+.course-box p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+.footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.details p {
+    font-size: 14px;
+}
+
+.signature {
+    text-align: center;
+}
+
+.signature p {
+    font-size: 14px;
+}
